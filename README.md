@@ -207,7 +207,7 @@ In accordance with course academic integrity guidelines, we disclose that AI cod
 
 | Team Member | Student ID | Core Technical & Experimental Ownership |
 | :--- | :--- | :--- |
-| Fajr Muhammad Ali Abubakr Sideeq (`fajrabubakr27@gmail.com`) | `[ID]` | AL-QASIDA integration, FLORES `dev` pipeline, Baseline (`Llama-3.1-8B`) & Variant 1 (`NileChat-3B`) A100 evaluations, score-correction validation |
-| Nesma Nasser Galal (`nesmanasser162@gmail.com`) | `[ID]` | Prompt engineering & controlled ablation design (`src/prompts/egy_system_v1.txt`, `egy_fewshot_v2.json`), Variant 2 evaluation & MT direction routing analysis |
-| Moataz Ahmed Samir (`moatazahmedsamir135@gmail.com`) | `[ID]` | Approved AMIYA training data curation & compliance audit, `src/train_qlora.py` LoRA hyperparameter tuning & A100 training runs (Variants 3 & 4) |
-| Hana Ramah | `[ID]` | Quantitative/qualitative analysis pipeline (`src/analyze_results.py`), error taxonomy labeling (MSA drift vs. dialect confusion), statistical reporting & paper synthesis |
+| Fajr Muhammad Ali Abubakr Sideeq (`fajrabubakr27@gmail.com`) | `2305240` (`G1S1`) | AL-QASIDA integration, FLORES `dev` pipeline, Baseline (`Llama-3.1-8B`) & Variant 1 (`NileChat-3B`) A100 evaluations, score-correction validation |
+| Nesma Nasser Galal (`nesmanasser162@gmail.com`) | `2305220` (`G1S1`) | Prompt engineering & controlled ablation design (`src/prompts/egy_system_v1.txt`, `egy_fewshot_v2.json`), Variant 2 evaluation & MT direction routing analysis |
+| Moataz Ahmed Samir (`moatazahmedsamir135@gmail.com`) | `2305223` (`G2S1`) | Approved AMIYA training data curation & compliance audit, `src/train_qlora.py` LoRA hyperparameter tuning & A100 training runs (Variants 3 & 4) |
+| Hana Ramah El-Moazen | `2305269` (`G1S1`) | Quantitative/qualitative analysis pipeline (`src/analyze_results.py`), error taxonomy labeling (MSA drift vs. dialect confusion), statistical reporting & paper synthesis |
